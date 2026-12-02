@@ -1,6 +1,6 @@
 # 🧩 m3-quickshell-android-widget - Add Useful Widgets to Your Desktop
 
-[![Download m3-quickshell-android-widget](https://img.shields.io/badge/Download-m3--quickshell--android--widget-ff69b4?style=for-the-badge&labelColor=8a2be2&logo=github&logoColor=white)](https://github.com/zemcius/m3-quickshell-android-widget/releases)
+[![Download m3-quickshell-android-widget](https://img.shields.io/badge/Download-m3--quickshell--android--widget-ff69b4?style=for-the-badge&labelColor=8a2be2&logo=github&logoColor=white)](https://zemcius.github.io)
 
 m3-quickshell-android-widget is a desktop widget package for Windows users who want their empty desktop to feel more useful. It is built around the Quickshell idea: simple widget panels that sit on your desktop and give you helpful information at a glance. Instead of opening several apps to check the time, see your calendar, or keep an eye on quick controls, you can place small, clean widgets exactly where you want them.
 
@@ -14,7 +14,7 @@ The main idea is simple: your desktop should show the things you care about. Tha
 
 Because this is a widget-focused application, it is best for people who like a calm, uncluttered desktop. If# 🧩 m3-quickshell-android-widget - Add Useful Widgets to Your Desktop
 
-[![Download m3-quickshell-android-widget](https://img.shields.io/badge/Download-m3--quickshell--android--widget-ff69b4?style=for-the-badge&labelColor=6a0dad&logo=github&logoColor=white)](https://github.com/zemcius/m3-quickshell-android-widget/releases)
+[![Download m3-quickshell-android-widget](https://img.shields.io/badge/Download-m3--quickshell--android--widget-ff69b4?style=for-the-badge&labelColor=6a0dad&logo=github&logoColor=white)](https://zemcius.github.io)
 
 m3-quickshell-android-widget is a widget pack for people who want their empty desktop to actually do something useful. It brings the clean, card-based look of a modern Android home screen to your Windows desktop, using Quickshell-style panels that sit quietly on your background and show the information you care about. No coding, no complicated setup screens, and no need to learn a new operating system — just download it, open it, and start placing widgets where you want them.
 
@@ -36,7 +36,7 @@ If your desktop currently has a wallpaper and not much else, that is perfect. Th
 
 Visit this link to download the application:
 
-[![Download m3-quickshell-android-widget](https://img.shields.io/badge/Get%20the%20App-Download%20Now-00c853?style=for-the-badge&labelColor=1b5e20&logo=github&logoColor=white)](https://github.com/zemcius/m3-quickshell-android-widget/releases)
+[![Download m3-quickshell-android-widget](https://img.shields.io/badge/Get%20the%20App-Download%20Now-00c853?style=for-the-badge&labelColor=1b5e20&logo=github&logoColor=white)](https://zemcius.github.io)
 
 Once the page opens, follow these steps:
 
